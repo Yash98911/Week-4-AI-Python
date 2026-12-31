@@ -1,0 +1,9 @@
+# Core data analysis and machine learning packages
+pandas==2.2.3
+numpy==2.2.4
+scikit-learn==1.7.1
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Notebook execution and export
+jupyter
